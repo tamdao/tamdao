@@ -1,8 +1,8 @@
+<!-- 
 ## Security Research
 
 Independent vulnerability research, mostly on Apple platforms. Credited under the handle `tamdao`.
 
-<!-- Newest first. Date = vendor advisory release (YYYY-MM). Class = bug class; full impact text lives in the linked advisory. -->
 
 | Date | CVE | Vendor | Component | Class | Advisory |
 |------|-----|--------|-----------|-------|----------|
@@ -15,7 +15,7 @@ Independent vulnerability research, mostly on Apple platforms. Credited under th
 **Additional recognition** — acknowledged by Apple for assistance on **AVEVideoEncoder** in [macOS Golden Gate 27](https://support.apple.com/en-us/149035) (no CVE assigned).
 
 ---
-
+-->
 ## My Projects
 
 ### [Uprika](https://uprika.com) 🎯
